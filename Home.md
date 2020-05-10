@@ -1,7 +1,11 @@
-Python and Deep learning programming LAB-2
-Team members
+**Python and Deep learning programming LAB-2**
+
+**Team members**
+
 Haritha Bheemineni CLASS ID: 8
+
 Satya Anusha Pratipati CLASS ID: 18
+
 Yamini Dontireddy CLASS ID: 28
 
 ## **Introduction**
